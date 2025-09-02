@@ -1,0 +1,7 @@
+In today’s digital world, people often forget the importance of keeping their login details safe.
+For example, some users still write down simple credentials like Mohamed1234 on sticky notes near their computers.
+This can be very risky because anyone passing by could see it.
+Another common mistake is reusing the same password across multiple accounts.
+If someone uses Mohamed1234 for their email, social media, and banking, then a single data leak could expose everything.
+Security experts always advise against weak passwords. Something like Mohamed1234 might look fine at first, but it’s actually very predictable and can be guessed easily by hackers.
+Instead, users should create strong, unique passwords for each account. Relying on something like Mohamed1234 in today’s online environment is simply not enough to stay protected.
